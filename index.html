@@ -1684,6 +1684,139 @@ html {
       padding: 12px 15px;
     }
   } 
+
+
+
+  /*count down time*/
+  .sa-cd-section {
+  width: 100%;
+  background: radial-gradient(circle at top, #1b1608 0%, #0b0b0b 65%, #070707 100%);
+  color: #ffffff;
+  padding: 72px 16px;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Noto Sans Sinhala', sans-serif;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.sa-cd-inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.sa-cd-tag {
+  display: inline-block;
+  color: #f5c84c;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.sa-cd-heading {
+  margin: 0 0 10px 0;
+  font-size: clamp(1.75rem, 5.5vw, 2.7rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.sa-cd-heading span {
+  color: #f5c84c;
+}
+
+.sa-cd-subtext {
+  margin: 0 0 32px 0;
+  color: #e6e6e6;
+  font-size: clamp(0.92rem, 2.5vw, 1.05rem);
+  line-height: 1.65;
+  max-width: 680px;
+}
+
+.sa-cd-subtext span {
+  color: #f5c84c;
+  font-weight: 700;
+}
+
+.sa-cd-grid {
+  width: 100%;
+  max-width: 960px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.sa-cd-box {
+  background: linear-gradient(160deg, #171510 0%, #0e0e0e 100%);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  border-top: 4px solid #f5c84c;
+  border-radius: 16px;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sa-cd-box:hover {
+  transform: translateY(-4px);
+  border-color: #f5c84c;
+  box-shadow: 0 18px 36px rgba(212, 175, 55, 0.16);
+}
+
+.sa-cd-num {
+  font-size: clamp(2rem, 7vw, 3.3rem);
+  font-weight: 800;
+  line-height: 1.05;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sa-cd-label {
+  font-size: clamp(0.88rem, 2.4vw, 1.02rem);
+  font-weight: 700;
+  color: #f5c84c;
+}
+
+.sa-cd-target-date {
+  margin: 22px 0 0 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #d8d8d8;
+  letter-spacing: 0.8px;
+}
+
+@media (min-width: 640px) {
+  .sa-cd-section {
+    padding: 84px 24px;
+  }
+
+  .sa-cd-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .sa-cd-box {
+    padding: 26px 16px;
+    border-radius: 18px;
+  }
+}
+
+
   </style>
 </head>
 <body>
@@ -1720,6 +1853,10 @@ html {
       <div class="btn-group">
         <a href="#register-form1" class="btn btn-primary" data-aos="fade-up" data-aos-duration="2100">Online Class එකට එකතු වෙන්න</a>
         <a href="#contact1" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">WhatsApp හරහා අසන්න</a>
+        
+      </div>
+      <div class="btn-group">
+       
         <a href="#mcq" class="btn btn-primary" data-aos="fade-up" data-aos-duration="2100">නොමිලයේ ප්‍රශ්න සහ සිසු සහයක සේවා </a>
         <a href="#class" class="btn btn-outline" data-aos="fade-up" data-aos-duration="2300">පන්ති කාලසටහන මෙතනින්</a>
       </div>
@@ -1727,6 +1864,44 @@ html {
     </div>
 
   </section>
+
+  <section id="countdown-2027" class="sa-cd-section">
+  <div class="sa-cd-inner">
+
+    <span class="sa-cd-tag sa-scroll-reveal">G.C.E. Advanced Level</span>
+    <h2 class="sa-cd-heading sa-scroll-reveal">
+      2027 A/L exam එකට <span>තව දවස්</span>
+    </h2>
+    <p class="sa-cd-subtext sa-scroll-reveal">
+      ඉලක්කය: <span>2027 අගෝස්තු 10</span> — සාර්ථක සූදානමකට අදම පියවර තබන්න.
+    </p>
+
+    <div class="sa-cd-grid sa-scroll-reveal" aria-live="polite">
+      <div class="sa-cd-box">
+        <span id="saCdDays" class="sa-cd-num">000</span>
+        <span class="sa-cd-label">දවස්</span>
+      </div>
+      <div class="sa-cd-box">
+        <span id="saCdHours" class="sa-cd-num">00</span>
+        <span class="sa-cd-label">පැය</span>
+      </div>
+      <div class="sa-cd-box">
+        <span id="saCdMinutes" class="sa-cd-num">00</span>
+        <span class="sa-cd-label">මිනිත්තු</span>
+      </div>
+      <div class="sa-cd-box">
+        <span id="saCdSeconds" class="sa-cd-num">00</span>
+        <span class="sa-cd-label">තත්පර</span>
+      </div>
+    </div>
+
+    <p id="saCdTargetNote" class="sa-cd-target-date sa-scroll-reveal">
+      Target Date: 2027.08.10
+    </p>
+
+  </div>
+</section>
+
 
   <!-- Results Section -->
 <section class="results-section">
@@ -2460,6 +2635,63 @@ html {
   });
 
 
+  //count down 
+(function () {
+  const saTargetDate2027 = new Date(2027, 7, 10, 0, 0, 0).getTime();
+
+  function saPadZero(num, minLength) {
+    const str = String(num);
+    return str.length >= minLength ? str : "0".repeat(minLength - str.length) + str;
+  }
+
+  function saUpdate2027Countdown() {
+    const daysEl = document.getElementById("saCdDays");
+    const hoursEl = document.getElementById("saCdHours");
+    const minutesEl = document.getElementById("saCdMinutes");
+    const secondsEl = document.getElementById("saCdSeconds");
+    const noteEl = document.getElementById("saCdTargetNote");
+
+    if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+    const now = new Date().getTime();
+    const diff = saTargetDate2027 - now;
+
+    if (diff <= 0) {
+      daysEl.textContent = "000";
+      hoursEl.textContent = "00";
+      minutesEl.textContent = "00";
+      secondsEl.textContent = "00";
+      if (noteEl) {
+        noteEl.textContent = "2027 A/L විභාග දිනය (2027.08.10) පැමිණ ඇත.";
+      }
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+    daysEl.textContent = saPadZero(days, 3);
+    hoursEl.textContent = saPadZero(hours, 2);
+    minutesEl.textContent = saPadZero(minutes, 2);
+    secondsEl.textContent = saPadZero(seconds, 2);
+  }
+
+  function saStart2027Countdown() {
+    saUpdate2027Countdown();
+    setInterval(saUpdate2027Countdown, 1000);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", saStart2027Countdown);
+  } else {
+    saStart2027Countdown();
+  }
+})();
+
+
+
   //result count 
  
   document.addEventListener("DOMContentLoaded", () => {
@@ -2543,6 +2775,9 @@ window.onclick = function(event) {
         modal.style.display = "none";
     }
 }
+
+
+
 </script>
 
 </body>
